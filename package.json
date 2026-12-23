@@ -1,0 +1,13 @@
+{
+  "name": "teamup",
+  "version": "1.0.0",
+  "description": "One command to hand work to Codex and Claude Code workers, with roles, limits, a job log and a reviewer who did not do the work.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "teamup": "bin/teamup.mjs" },
+  "files": ["bin", "agents", "skills", "docs"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/teamup.test.mjs" },
+  "repository": "github:theBCA/teamup",
+  "keywords": ["ai-agents", "claude-code", "codex", "orchestration", "code-review"]
+}
